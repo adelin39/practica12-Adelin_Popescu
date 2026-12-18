@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Nuestras pelis recomndadas</title>
+    <link>https://adelin39.github.io/practica12-Adelin_Popescu/</link>
+    <description>reseñas, notas y mas</description>
+    <item>
+      <title>Interstellar</title>
+      <link>entrada.html</link>
+      <guid isPermaLink="false">---</guid>
+      <pubDate>---</pubDate>
+      <description>---</description>
+      <enclosure url="---" length="---" type="---"/>
+    </item>
+
+    <item>
+      <title>---</title>
+      <link>---</link>
+      <guid isPermaLink="false">---</guid>
+      <pubDate>---</pubDate>
+      <description>---</description>
+      <enclosure url="---" length="---" type="---"/>
+    </item>
+  </channel>
+</rss>
